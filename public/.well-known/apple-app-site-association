@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["H9DPH4DQG7.com.andresboedo.add2wallet"],
+        "components": [
+          { "/": "/*", "comment": "All paths for links.add2wallet.app" }
+        ]
+      }
+    ]
+  }
+}
